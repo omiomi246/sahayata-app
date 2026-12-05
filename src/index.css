@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer base {
+:root {
+--sahayata-navy: #102b46;
+--sahayata-navy-light: #1a3f63;
+--sahayata-teal: #0f9f9a;
+--sahayata-teal-dark: #0b827e;
+--sahayata-bg: #f4f8fa;
+--sahayata-white: #ffffff;
+--sahayata-muted: #64748b;
+--sahayata-border: #e2e8f0;
+}
+
+body {
+font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+background-color: var(--sahayata-bg);
+color: var(--sahayata-navy);
+margin: 0;
+padding: 0;
+overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+letter-spacing: -0.02em;
+}
+}
